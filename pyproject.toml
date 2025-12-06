@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mini-turtle-drawer"
+version = "1.0.0"
+description = "Un paquete simple que simula movimientos básicos estilo turtle con estado global."
+readme = "README.md"
+authors = [
+    {name = "Tu Nombre", email = "tu.email@ejemplo.com"},
+]
+license = {text = "MIT License"}
+keywords = ["turtle", "educativo", "modularidad", "paquete"]
+
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+dependencies = []
